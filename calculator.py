@@ -44,17 +44,44 @@ def power(a, b):
     return a ** b
 
 
-def percent(a, b):
-    pass
+def percent(value, percentage):
+    one_percent = value / 100
+    result = one_percent * percentage
+    return result
 
 
 def absolut(a):
-    pass
+    if a < 0:
+        a = a * (-1)
+        return a
+    else:
+        return a
+        
 
 # Gerade Zahl, sonst ungerade(return False)
-def is_even():
-    pass
+def is_even(a):
+    if a % 2 == 0:
+        return True
+    else:
+        return False
 
 
-def factorial(a):
-    pass
+def factorial(n):
+    if n < 0:
+        raise ValueError("Geben sie bitte eine Zahl größer als 0 ein!")
+    else:
+        result = 1
+        for i in range(n, 0, -1):
+            result = result * i
+    return result
+
+
+# Größter Gemeinsamer-Teiler
+def gcd(a, b):
+    while b != 0:
+        result = a % b
+        a = b
+        b = result
+    return a
+
+print(gcd(15, 6))
