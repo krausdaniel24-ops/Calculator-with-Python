@@ -84,4 +84,11 @@ def gcd(a, b):
         b = result
     return a
 
-print(gcd(15, 6))
+
+def lcm(a, b):
+    divisor = gcd(a, b)
+
+    kgV = (a * b) // divisor
+    return kgV
+    
+print(lcm(3, 5))
