@@ -92,3 +92,14 @@ def lcm(a, b):
     return kgV
     
 print(lcm(3, 5))
+
+
+def is_prime(n):
+    if n < 2:
+        return False
+
+    for i in range(1, n - 1):
+        if i
+        n % i
+
+    return (n, "Eine Primzahl")
