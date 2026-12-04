@@ -43,13 +43,13 @@ def modulo(a, b):
 def power(a, b):
     return a ** b
 
-
+# Prozentrechner
 def percent(value, percentage):
     one_percent = value / 100
     result = one_percent * percentage
     return result
 
-
+# Betragsfunktion
 def absolut(a):
     if a < 0:
         a = a * (-1)
@@ -65,7 +65,7 @@ def is_even(a):
     else:
         return False
 
-
+# Fakultät
 def factorial(n):
     if n < 0:
         raise ValueError("Geben sie bitte eine Zahl größer als 0 ein!")
@@ -84,7 +84,7 @@ def gcd(a, b):
         b = result
     return a
 
-
+# Kleinster gemeinsames Vielfaches
 def lcm(a, b):
     divisor = gcd(a, b)
 
@@ -94,12 +94,13 @@ def lcm(a, b):
 print(lcm(3, 5))
 
 
+# Primzahlen Rechner
 def is_prime(n):
     if n < 2:
         return False
 
-    for i in range(1, n - 1):
-        if i
-        n % i
+    for i in range(2, n):
+        if n % i == 0:
+            return False
 
-    return (n, "Eine Primzahl")
+    return True
