@@ -1,5 +1,6 @@
 """All calculates."""
 
+
 # Minus-Rechnen
 def subtract(a, b):
     return a - b
@@ -43,11 +44,13 @@ def modulo(a, b):
 def power(a, b):
     return a ** b
 
+
 # Prozentrechner
 def percent(value, percentage):
     one_percent = value / 100
     result = one_percent * percentage
     return result
+
 
 # Betragsfunktion
 def absolut(a):
@@ -64,6 +67,7 @@ def is_even(a):
         return True
     else:
         return False
+
 
 # Fakultät
 def factorial(n):
@@ -84,14 +88,13 @@ def gcd(a, b):
         b = result
     return a
 
+
 # Kleinster gemeinsames Vielfaches
 def lcm(a, b):
     divisor = gcd(a, b)
 
     kgV = (a * b) // divisor
     return kgV
-    
-print(lcm(3, 5))
 
 
 # Primzahlen Rechner

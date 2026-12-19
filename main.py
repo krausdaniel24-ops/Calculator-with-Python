@@ -31,51 +31,87 @@ def main():
             choice = int(input("Geben sie bitte ihre Programm-Auwahl ein :"))
 
 
-
             if choice == 1:
-                a = int(input("Geben sie "))
-                calculator.add()
+                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
+                b = float(input("Geben Sie ihr b (Kommazahl mit Punkt -> 1.0) ein: "))
+                result = calculator.add(a, b)
+                print(result)
 
-            if choice == 2:
-                calculator.subtract()
+            elif choice == 2:
+                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
+                b = float(input("Geben Sie ihr b (Kommazahl mit Punkt -> 1.0) ein: "))                
+                result = calculator.subtract(a ,b)
+                print(result)
 
-            if choice == 3:
-                calculator.divide()
+            elif choice == 3:
+                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
+                b = float(input("Geben Sie ihr b (Kommazahl mit Punkt -> 1.0) ein: "))                
+                result = calculator.divide(a, b)
+                print(result)
 
-            if choice == 4:
-                calculator.multiply()
+            elif choice == 4:
+                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
+                b = float(input("Geben Sie ihr b (Kommazahl mit Punkt -> 1.0) ein: "))
+                result = calculator.multiply(a, b)
+                print(result)
 
-            if choice == 5:
-                calculator.floor_divide()
+            elif choice == 5:
+                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
+                b = float(input("Geben Sie ihr b (Teiler/Modulo) (Kommazahl mit Punkt -> 1.0) ein: "))
+                result = calculator.floor_divide(a, b)
+                print(result)
 
-            if choice == 6:
-                calculator.modulo()
+            elif choice == 6:
+                a = float(input("Geben Sie ihr a (Zahl) (Kommazahl mit Punkt -> 1.0) ein: "))
+                b = float(input("Geben Sie ihr b (Modulo) (Kommazahl mit Punkt -> 1.0) ein: "))
+                result = calculator.modulo(a, b)
+                print(result)
 
-            if choice == 7:
-                calculator.power()
+            elif choice == 7:
+                a = float(input("Geben Sie ihr a (Basis) (Kommazahl mit Punkt -> 1.0) ein: "))
+                b = float(input("Geben Sie ihr b (Exponent) (Kommazahl mit Punkt -> 1.0) ein: "))                
+                result = calculator.power(a, b)
+                print(result)
 
-            if choice == 8:
-                calculator.percent()
+            elif choice == 8:
+                value = float(input("Geben Sie ihren Wert ein: "))
+                percentage = int(input("Geben Sie ihren Prozentwert ein: "))
+                result = calculator.percent(value, percentage)
+                print(result)
 
-            if choice == 9:
-                calculator.absolut()
+            elif choice == 9:
+                a = float(input("Geben Sie ihr a als Betrag ein: "))
+                result = calculator.absolut(a)
+                print(result)
 
-            if choice == 10:
-                calculator.is_even()
+            elif choice == 10:
+                a = int(input("Geben Sie ihr a, zur Überprüfung ob es gerade oder ungerade ist ein: "))
+                result = calculator.is_even(a)
+                print(result)
 
-            if choice == 11:
-                calculator.factorial()
+            elif choice == 11:
+                n = int(input("Geben Sie ein n, für die Fakultäts-Rechnung ein: "))
+                result = calculator.factorial(n)
+                print(result)
 
-            if choice == 12:
-                calculator.gcd()
+            elif choice == 12:
+                a = int(input("Geben Sie ihre erste Zahl ein: "))
+                b = int(input("Geben Sie ihre zweite Zahl ein: "))
+                result = calculator.gcd(a, b)
+                print(result)
 
-            if choice == 13:
-                calculator.lcm()
+            elif choice == 13:
+                a = int(input("Geben sie ein a, für die erste Zahl ein: "))
+                b = int(input("Geben sie ein b, für die zweite Zahl ein: "))
+                result = calculator.lcm(a, b)
+                print(result)
 
-            if choice == 14:
-                calculator.is_prime()
+            elif choice == 14:
+                n = int(input("Geben Sie ihr n ein, für den Primzahltest: "))
+                result = calculator.is_prime(n)
+                print(result)
 
-            if choice == 15:
+            elif choice == 15:
                 break
 
             else:
