@@ -63,10 +63,7 @@ def absolut(a):
 
 # Gerade Zahl, sonst ungerade(return False)
 def is_even(a):
-    if a % 2 == 0:
-        return True
-    else:
-        return False
+    return a % 2 == 0
 
 
 # Fakultät
