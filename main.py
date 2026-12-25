@@ -14,6 +14,7 @@ def main():
     last_result = None 
 
     while True:
+        # Programm-Choice
         print("--- 1.Addition")
         print("--- 2.Subtraktion")
         print("--- 3.Division")
@@ -32,9 +33,9 @@ def main():
         print("--- 15.Beenden ---")
         
         try:
-            choice = int(input("Geben sie bitte ihre Programm-Auwahl ein :"))
+            choice = int(input("Geben sie bitte ihre Programm-Auswahl ein :"))
 
-
+            # Addition
             if choice == 1:
                 a = get_number(last_result)
                 b = get_number(last_result)
@@ -42,6 +43,7 @@ def main():
                 print(result)
                 last_result = result 
 
+            # Subtraction
             elif choice == 2:
                 a = get_number(last_result)
                 b = get_number(last_result)            
@@ -49,6 +51,7 @@ def main():
                 print(result)
                 last_result = result
 
+            # Division
             elif choice == 3:
                 a = get_number(last_result)
                 b = get_number(last_result)             
@@ -56,6 +59,7 @@ def main():
                 print(result)
                 last_result = result
 
+            # Multiplication
             elif choice == 4:
                 a = get_number(last_result)
                 b = get_number(last_result)
@@ -63,6 +67,7 @@ def main():
                 print(result)
                 last_result = result
 
+            # Floor Divide (Ganzzahlige Divison, Rest fällt weg)
             elif choice == 5:
                 a = get_number(last_result)
                 b = get_number(last_result)
@@ -70,6 +75,7 @@ def main():
                 print(result)
                 last_result = result
 
+            # mod
             elif choice == 6:
                 a = get_number(last_result)
                 b = get_number(last_result)
@@ -77,6 +83,7 @@ def main():
                 print(result)
                 last_result = result
 
+            # Power (Potenzierung)
             elif choice == 7:
                 a = get_number(last_result)
                 b = get_number(last_result)               
@@ -84,6 +91,7 @@ def main():
                 print(result)
                 last_result = result
 
+            # Percentage
             elif choice == 8:
                 value = get_number(last_result)
                 percentage = get_number(last_result)
@@ -91,23 +99,27 @@ def main():
                 print(result)
                 last_result = result
 
+            # Absolut 
             elif choice == 9:
                 a = get_number(last_result)
                 result = calculator.absolut(a)
                 print(result)
                 last_result = result
 
+            # Even 
             elif choice == 10:
                 a = int(get_number(last_result))
                 result = calculator.is_even(a)
                 print(result)
 
+            # Factorial
             elif choice == 11:
                 n = int(get_number(last_result))
                 result = calculator.factorial(n)
                 print(result)
                 last_result = result
 
+            # ggT 
             elif choice == 12:
                 a = int(get_number(last_result))
                 b = int(get_number(last_result))
@@ -115,6 +127,7 @@ def main():
                 print(result)
                 last_result = result
 
+            # kgV
             elif choice == 13:
                 a = int(get_number(last_result))
                 b = int(get_number(last_result))
@@ -122,11 +135,13 @@ def main():
                 print(result)
                 last_result = result
 
+            # Prim
             elif choice == 14:
                 n = int(get_number(last_result))
                 result = calculator.is_prime(n)
                 print(result)
 
+            # End
             elif choice == 15:
                 break
 
