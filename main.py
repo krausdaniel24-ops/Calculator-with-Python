@@ -7,7 +7,11 @@ import calculator
 
 
 def main():
+    """Show the menu and run the chosen calculation"""
+
     print("----- Willkommen zum Taschenrechner -----")
+
+    last_result = None 
 
     while True:
         print("--- 1.Addition")
@@ -32,82 +36,94 @@ def main():
 
 
             if choice == 1:
-                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
-                b = float(input("Geben Sie ihr b (Kommazahl mit Punkt -> 1.0) ein: "))
+                a = get_number(last_result)
+                b = get_number(last_result)
                 result = calculator.add(a, b)
                 print(result)
+                last_result = result 
 
             elif choice == 2:
-                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
-                b = float(input("Geben Sie ihr b (Kommazahl mit Punkt -> 1.0) ein: "))                
+                a = get_number(last_result)
+                b = get_number(last_result)            
                 result = calculator.subtract(a ,b)
                 print(result)
+                last_result = result
 
             elif choice == 3:
-                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
-                b = float(input("Geben Sie ihr b (Kommazahl mit Punkt -> 1.0) ein: "))                
+                a = get_number(last_result)
+                b = get_number(last_result)             
                 result = calculator.divide(a, b)
                 print(result)
+                last_result = result
 
             elif choice == 4:
-                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
-                b = float(input("Geben Sie ihr b (Kommazahl mit Punkt -> 1.0) ein: "))
+                a = get_number(last_result)
+                b = get_number(last_result)
                 result = calculator.multiply(a, b)
                 print(result)
+                last_result = result
 
             elif choice == 5:
-                a = float(input("Geben Sie ihr a (Kommazahl mit Punkt -> 1.0) ein: "))
-                b = float(input("Geben Sie ihr b (Teiler/Modulo) (Kommazahl mit Punkt -> 1.0) ein: "))
+                a = get_number(last_result)
+                b = get_number(last_result)
                 result = calculator.floor_divide(a, b)
                 print(result)
+                last_result = result
 
             elif choice == 6:
-                a = float(input("Geben Sie ihr a (Zahl) (Kommazahl mit Punkt -> 1.0) ein: "))
-                b = float(input("Geben Sie ihr b (Modulo) (Kommazahl mit Punkt -> 1.0) ein: "))
+                a = get_number(last_result)
+                b = get_number(last_result)
                 result = calculator.modulo(a, b)
                 print(result)
+                last_result = result
 
             elif choice == 7:
-                a = float(input("Geben Sie ihr a (Basis) (Kommazahl mit Punkt -> 1.0) ein: "))
-                b = float(input("Geben Sie ihr b (Exponent) (Kommazahl mit Punkt -> 1.0) ein: "))                
+                a = get_number(last_result)
+                b = get_number(last_result)               
                 result = calculator.power(a, b)
                 print(result)
+                last_result = result
 
             elif choice == 8:
-                value = float(input("Geben Sie ihren Wert ein: "))
-                percentage = int(input("Geben Sie ihren Prozentwert ein: "))
+                value = get_number(last_result)
+                percentage = get_number(last_result)
                 result = calculator.percent(value, percentage)
                 print(result)
+                last_result = result
 
             elif choice == 9:
-                a = float(input("Geben Sie ihr a als Betrag ein: "))
+                a = get_number(last_result)
                 result = calculator.absolut(a)
                 print(result)
+                last_result = result
 
             elif choice == 10:
-                a = int(input("Geben Sie ihr a, zur Überprüfung ob es gerade oder ungerade ist ein: "))
+                a = int(get_number(last_result))
                 result = calculator.is_even(a)
                 print(result)
 
             elif choice == 11:
-                n = int(input("Geben Sie ein n, für die Fakultäts-Rechnung ein: "))
+                n = int(get_number(last_result))
                 result = calculator.factorial(n)
                 print(result)
+                last_result = result
 
             elif choice == 12:
-                a = int(input("Geben Sie ihre erste Zahl ein: "))
-                b = int(input("Geben Sie ihre zweite Zahl ein: "))
+                a = int(get_number(last_result))
+                b = int(get_number(last_result))
                 result = calculator.gcd(a, b)
                 print(result)
+                last_result = result
 
             elif choice == 13:
-                a = int(input("Geben sie ein a, für die erste Zahl ein: "))
-                b = int(input("Geben sie ein b, für die zweite Zahl ein: "))
+                a = int(get_number(last_result))
+                b = int(get_number(last_result))
                 result = calculator.lcm(a, b)
                 print(result)
+                last_result = result
 
             elif choice == 14:
-                n = int(input("Geben Sie ihr n ein, für den Primzahltest: "))
+                n = int(get_number(last_result))
                 result = calculator.is_prime(n)
                 print(result)
 
@@ -121,6 +137,17 @@ def main():
             print("Geben sie eine gültige Zahl ein!")
 
 
+def get_number(last_result):
+    """Ask the user for a number, 'ans' returns the last result"""
+    while True:
+        choice = input("Geben sie eine Zahl oder 'ans' ein:")
+        if choice == "ans":
+            if last_result is None:
+                print("Es gibt noch kein Ergebnis!")
+            else:
+                return last_result
+        else:
+            return float(choice)
 
 
 if __name__ == "__main__":
