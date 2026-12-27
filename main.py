@@ -141,7 +141,7 @@ def main():
 
             # Prim
             elif choice == 14:
-                n = int(get_number(last_result))
+                n = get_number(last_result)
                 result = calculator.is_prime(n)
                 print(result)
 
