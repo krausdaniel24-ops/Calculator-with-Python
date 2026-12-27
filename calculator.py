@@ -72,7 +72,7 @@ def is_even(a):
 # Fakultät
 def factorial(n):
     if n < 0:
-        raise ValueError("Geben sie bitte eine Zahl größer als 0 ein!")
+        raise ValueError("Geben sie bitte eine Zahl größer oder gleich 0 ein!")
     else:
         result = 1
         for i in range(n, 0, -1):
@@ -102,7 +102,7 @@ def lcm(a, b):
 
 # Primzahlen Rechner
 def is_prime(n):
-    if n < 2:
+    if n < 2 or n % 1 != 0:
         return False
 
     for i in range(2, int(n)):
