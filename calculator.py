@@ -42,6 +42,8 @@ def modulo(a, b):
 
 # Potenzierung-Rechnen(Exponenten-Rechnung)
 def power(a, b):
+    if a == 0 and b < 0:
+        raise ValueError("0 darf keine negative Hochzahl haben!")
     return a ** b
 
 
