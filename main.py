@@ -112,7 +112,7 @@ def main():
 
             # Even 
             elif choice == 10:
-                a = int(get_number(last_result))
+                a = get_number(last_result)
                 result = calculator.is_even(a)
                 print(result)
 

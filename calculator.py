@@ -65,8 +65,9 @@ def absolut(a):
 
 # Gerade Zahl, sonst ungerade(return False)
 def is_even(a):
+    if a % 1 != 0:
+        raise ValueError("Sie können nur ganze Zahlen eingeben!")
     return a % 2 == 0
-
 
 # Fakultät
 def factorial(n):
