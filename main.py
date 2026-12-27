@@ -34,7 +34,11 @@ def main():
         
         try:
             choice = int(input("Geben sie bitte ihre Programm-Auswahl ein :"))
+        except ValueError:
+            print("Geben sie eine gültige Zahl bitte ein!")
+            continue
 
+        try:
             # Addition
             if choice == 1:
                 a = get_number(last_result)
@@ -148,8 +152,8 @@ def main():
             else:
                 print("Geben sie bitte eine Zahl zwischen 1-15 ein!")
 
-        except ValueError:
-            print("Geben sie eine gültige Zahl ein!")
+        except ValueError as e:
+            print("Fehler:", e)
 
 
 def get_number(last_result):
@@ -162,7 +166,11 @@ def get_number(last_result):
             else:
                 return last_result
         else:
-            return float(choice)
+            try:
+                return float(choice)
+            except ValueError:
+                print("Geben sie bitte eine Zahl oder ein Float ein!")
+            
 
 
 if __name__ == "__main__":
