@@ -91,6 +91,9 @@ def gcd(a, b):
 
 # Kleinster gemeinsames Vielfaches
 def lcm(a, b):
+    if a == 0 and b == 0:
+        raise ValueError("Das kgV von 0 und 0 gibt es nicht!")
+    
     divisor = gcd(a, b)
 
     kgV = (a * b) // divisor
